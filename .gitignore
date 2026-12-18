@@ -1,0 +1,25 @@
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 训练产物与模型权重
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# 本地调试、草稿与进度记录
+dsh_debug/
+dsh_scripts/
+dsh_test/
+progress.txt
+*.log
+
+# 环境密钥与系统文件
+.env
+.DS_Store
+Thumbs.db
