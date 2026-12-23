@@ -4,4 +4,8 @@
 
 ## 内容
 
-- [深度学习笔记](deep-learning-notes/)：PyTorch 入门与实践笔记，正文位于 `notes/`，配套 Notebook 位于 `chapter02/`。
+### 1. 深度学习笔记(`./deep-learning-notes`)
+
+笔记正文位于 `notes/`，配套 Notebook 位于 `chapterXX/`。
+
+> https://github.com/datawhalechina/deep-learning-notes
